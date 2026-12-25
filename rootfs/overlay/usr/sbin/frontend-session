@@ -118,6 +118,7 @@ fi
 # FAT cards, the ones with anything but zeros here (see init/mount.h).
 open_card() {
 	mount -t vfat -o "rw,utf8,noatime,shortname=mixed" "$1" "$2" 2>/dev/null && return
+	mount -t ext4 -o rw,noatime "$1" "$2" 2>/dev/null && return
 	cmp -s -n 53 "$1" /dev/zero 11 && mount -t exfat -o rw,noatime "$1" "$2" 2>/dev/null
 }
 
@@ -297,7 +298,7 @@ else
 	else
 		message="SD CARD CORRUPTED, PLEASE CHECK"
 		case "$(blkid "$dev" 2>/dev/null)" in
-			*'TYPE="vfat"'*|*'TYPE="exfat"'*) ;;
+			*'TYPE="vfat"'*|*'TYPE="exfat"'*|*'TYPE="ext4"'*) ;;
 			*TYPE=*) message="WRONG CARD FORMAT" ;;
 		esac
 	fi

@@ -511,7 +511,7 @@ for slot in 1 2; do
 	expect 'ADD FRONTEND TO SD CARD'
 	for format in ntfs ext4 unknown vfat exfat; do
 		case "$format" in
-			ntfs|ext4) message='WRONG CARD FORMAT' ;;
+			ntfs) message='WRONG CARD FORMAT' ;;
 			*) message='SD CARD CORRUPTED, PLEASE CHECK' ;;
 		esac
 		for mounted in none tf1; do
@@ -567,6 +567,7 @@ for card in fat unreadable empty exfat; do
 	esac
 	run_session
 	grep -q '^-t vfat ' /tmp/mount.log
+	grep -q '^-t ext4 ' /tmp/mount.log
 	case "$card" in
 		exfat) grep -q '^-t exfat ' /tmp/mount.log ;;
 		*) ! grep -qE '^-t (auto|exfat) ' /tmp/mount.log ;;

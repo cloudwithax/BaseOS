@@ -117,7 +117,7 @@ for slot in mmcblk0p7 mmcblk1p1; do
 		run
 		tried="$(sort -u /tmp/ch/run/events | tr '\n' ' ')"
 		case "${format%%-*} $tried" in
-			"fat32 /dev/$slot vfat "|"exfat "*"/dev/$slot exfat "*) ;;
+			"fat32 /dev/$slot ext4 /dev/$slot vfat "|"exfat /dev/$slot exfat /dev/$slot ext4 "*) ;;
 			*) fail "$format card in $slot: tried $tried" ;;
 		esac
 	done

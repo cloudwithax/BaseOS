@@ -237,6 +237,7 @@ static int try_mount_card(const char *dev)
     static const char zeros[53];
     char start[65];
     if (mount(dev, "/mnt/sdcard", "vfat", MS_NOATIME, "utf8,shortname=mixed") == 0) return 0;
+    if (mount(dev, "/mnt/sdcard", "ext4", MS_NOATIME, NULL) == 0) return 0;
     if (read_small_file(dev, start, sizeof(start)) != 64 || memcmp(start + 11, zeros, 53) != 0)
         return -1;
     int fd = preread_exfat_bitmap(dev);

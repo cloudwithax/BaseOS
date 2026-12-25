@@ -78,7 +78,7 @@ replacing the boot-resource artwork separately.
 | frontend update | `UPDATING FRONTEND` | boot stage 85 |
 | installer cannot run | `INSTALL FAILED: SEE BASEOS-BOOT.LOG` | none |
 | no frontend or installer on the card | `ADD FRONTEND TO SD CARD` | none |
-| card refused, with a known format other than FAT32 or exFAT | `WRONG CARD FORMAT` | none |
+| card refused, with a known format other than FAT32, exFAT or ext4 | `WRONG CARD FORMAT` | none |
 | any other card refused | `SD CARD CORRUPTED, PLEASE CHECK` | none |
 | card changed while waiting, but the old one is still busy | `PRESS RESET TO CONTINUE` | none |
 | one-time v1.4.0 boot-pair migration | `OPTIMISING STARTUP: KEEP POWER ON` | none |
