@@ -70,6 +70,8 @@ docker run --rm --platform "$BASEOS_DOCKER_PLATFORM_HOST" \
 	mv "$out"/mainline/spl/u-boot-*/ /tmp/
 	mv "$out"/mainline/u-boot-*.tar.gz /tmp/
 	cp -a "$out"/. /out/
-' sh "$TARGET"
+	# The next build of this model has to be able to delete it.
+	chown -R "$2" /out
+' sh "$TARGET" "$(id -u):$(id -g)"
 rm -rf "$OUT"
 mv "$stage" "$OUT"

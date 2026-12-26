@@ -5,7 +5,11 @@ handles the hardware and starts your choice of frontend:
 [NextUI](https://nextui.loveretro.games), [Slot](https://slot-cfw.fyi),
 [spruceOS](https://spruceui.github.io), [and more](#frontends), or your own. It has no menu of its own.
 
-**[Installation guide](https://github.com/pvaibhav/BaseOS/wiki/BaseOS-Install-Guide)** · **[Download latest release](https://github.com/pvaibhav/BaseOS/releases/latest)**
+This is [unslot](https://github.com/cloudwithax/unslot)'s build of
+[BaseOS by pvaibhav](https://github.com/pvaibhav/BaseOS). It also opens ext4
+cards, which the original refuses from v1.7.1 on. On an ext4 card, install only the updates released here.
+
+**[Download latest release](https://github.com/cloudwithax/BaseOS/releases/latest)**
 
 ## Supported devices
 
@@ -47,15 +51,13 @@ seconds on the RG SP (v1.6.x).
 
 ## Frontends
 
-Pick one frontend per card and follow the
-[Installation guide](https://github.com/pvaibhav/BaseOS/wiki/BaseOS-Install-Guide)
-for setup:
+Pick one frontend per card:
 
 - **[NextUI](https://nextui.loveretro.games):** official v6.15.0 and later work
   directly on BaseOS without stock-OS workarounds.
 - **[Slot](https://slot-cfw.fyi):** focused Game Boy, Game Boy Color, and Game
   Boy Advance frontend. For RetroAchievements and cheats, try
-  [my Slot fork](https://github.com/pvaibhav/slot).
+  [unslot](https://github.com/cloudwithax/unslot).
 - **[spruceOS](https://spruceui.github.io):** full-featured frontend with
   optional two-card setup through its installer.
 - **[plorpOS](https://github.com/thwonp/plorpOS):** fast frontend with a full
@@ -71,15 +73,12 @@ for setup:
 
 ## Installation and updates
 
-**Fresh install:** [download your model's `.img.zip`](https://github.com/pvaibhav/BaseOS/releases/latest),
+**Fresh install:** [download your model's `.img.zip`](https://github.com/cloudwithax/BaseOS/releases/latest),
 flash it to TF1, and boot once to expand the card before adding a frontend.
-Follow the [Installation guide](https://github.com/pvaibhav/BaseOS/wiki/BaseOS-Install-Guide)
-for one-card and two-card setup.
 
 **Updating:** copy your model's `.bosupd` file to the root of your frontend card
-and restart. Your games, saves, and settings stay put. See the
-[update guide](https://github.com/pvaibhav/BaseOS/wiki/BaseOS-Install-Guide#how-to-update-baseos)
-for details or troubleshooting with `baseos-boot.log`.
+and restart. Your games, saves, and settings stay put. If something
+goes wrong, look in `baseos-boot.log` on that card.
 
 ## Settings
 

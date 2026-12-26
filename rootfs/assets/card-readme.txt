@@ -45,11 +45,14 @@ frontends (NextUI also supports exFAT). Whenever a readable TF2 card is
 inserted, Base OS uses it instead of this card's data partition.
 
 Installation guide and developer details:
-https://github.com/pvaibhav/BaseOS/wiki/BaseOS-Install-Guide
-https://github.com/pvaibhav/BaseOS#installation-and-updates
+https://github.com/cloudwithax/BaseOS#installation-and-updates
 
 Updating Base OS
 ----------------
+
+Only use updates from https://github.com/cloudwithax/BaseOS/releases.
+This card may be formatted ext4, which other builds of Base OS 1.7.1 and later
+refuse to open.
 
 You never need to reflash to move to a new Base OS version. Copy the release's
 .bosupd file onto this card and power the handheld on. Base OS installs it to
@@ -96,7 +99,7 @@ Hostnames accept 1-63 ASCII letters, digits and hyphens, with no hyphen at
 either end. TF1 supplies settings even when the frontend is on TF2.
 
 Full settings reference, including SSH password configuration:
-https://github.com/pvaibhav/BaseOS#settings
+https://github.com/cloudwithax/BaseOS#settings
 
 Boot diagnostics
 ----------------

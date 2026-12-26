@@ -31,7 +31,7 @@ third-party software compiled by the build scripts under `/usr/share/licenses/`.
 
 | Component | Version / Pin | License | Upstream source | Device path |
 |---|---|---|---|---|
-| BaseOS | see `VERSION` | MIT (kernel modules & SPL: GPL-2.0) | https://github.com/pvaibhav/BaseOS | `/usr/share/licenses/baseos/` |
+| BaseOS | see `VERSION` | MIT (kernel modules & SPL: GPL-2.0) | https://github.com/cloudwithax/BaseOS | `/usr/share/licenses/baseos/` |
 | BusyBox | Alpine 3.20 `busybox-static` (1.36.1) | GPL-2.0-only | https://busybox.net/ | `/usr/share/licenses/busybox/LICENSE` |
 | GNU Bash | 5.2.37 | GPL-3.0-or-later | https://ftp.gnu.org/gnu/bash/bash-5.2.37.tar.gz | `/usr/share/licenses/bash/COPYING` |
 | Dropbear | 2024.85 | MIT | https://matt.ucc.asn.au/dropbear/releases/dropbear-2024.85.tar.bz2 | `/usr/share/licenses/dropbear/LICENSE` |
@@ -68,7 +68,7 @@ For any GPL or LGPL component compiled by BaseOS (including BusyBox, GNU Bash,
 e2fsck, Avahi, libdaemon, the out-of-tree `h700_*` kernel modules, the
 `snd-usb-audio` modules, and the U-Boot SPL loader), corresponding source code
 can be rebuilt directly from this repository or requested from the maintainer
-via [GitHub Issues](https://github.com/pvaibhav/BaseOS/issues) for at least
+via [GitHub Issues](https://github.com/cloudwithax/BaseOS/issues) for at least
 three years following any binary distribution.
 
 ## Stock firmware components harvested from Anbernic images
